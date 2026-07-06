@@ -11,7 +11,7 @@ The reader should come away thinking: "This organisation knows what it's talking
 ## The six content rules
 
 ### 1. First-person plural
-"We sit between farming communities and the market." "We take no stake in the credits."
+"We sit between farming communities and the market." "We review the contracts and negotiate the terms."
 — Never "I". Rarely "you" (reserved for direct calls to action).
 
 ### 2. Stewards, not beneficiaries
@@ -24,14 +24,33 @@ Farmers are *stewards* — protagonists of every artefact. They *thrive, lead, n
 Lakh/crore for domestic contexts: `27 lakh` not `2.7 million` when addressing Indian audiences.
 
 ### 4. No hype
-**Banned words:** revolutionary, game-changing, disruptive, unlock the future, transformative, powerful, leverage (as buzzword), empowerment-as-marketing.
-**On-brand alternatives:** fair, transparent, accountable, verifiable, rooted, rights-based, community-led, rigorous, traceable, independent.
+**Banned words:** revolutionary, game-changing, disruptive, unlock the future, transformative, powerful, leverage (as buzzword), empowerment-as-marketing. Also banned in public copy: "gated" / "gate" (for access), and money-position claims — see Public-copy guardrails below.
+**On-brand alternatives:** fair, transparent, accountable, verifiable, rooted, rights-based, community-led, rigorous, traceable, independent, curated.
 
 ### 5. No emoji. Anywhere.
 Use real iconography (Lucide stroke icons), SDG tiles, mono labels, or nothing. This includes 🌱 🌍 🤝 — replace with a Lucide stroke or — usually — nothing.
 
 ### 6. No vague environmental claims
-Every environmental claim needs backing data. "C-GEM-verified projects have sequestered X tonnes" not "helping the planet breathe".
+Every environmental claim needs backing data, and its status. "C-GEM-verified projects have sequestered X tonnes (verified)" or "~21 Mt CO2e mitigation potential over 20 years (estimated)" — never "helping the planet breathe". Every environmental/impact figure carries its basis and status (estimated / verified).
+
+---
+
+## Public-copy guardrails (non-negotiable — apply everywhere)
+
+These are hard content rules, not stylistic preferences. Breaking one ships a factual or compliance problem, not just an off-brand line.
+
+### No money-position claims
+Never write "no stake," "no cut," "we take nothing," "no commercial interest," "no financial interest," or any gift-economy mechanics in public copy. A portion of the credit *does* return to C-GEM, so these claims are misleading. C-GEM's financial position is not stated in public copy at all. The moral position is carried by *independence* and *representing growers only* — not by a money claim.
+— Instead of "no stake in the credits" → "we represent the community, and only the community."
+— Instead of "no financial interest in the outcome" → "independent — accountable to the community, not to a deal closing."
+
+### Never call pipeline access "gated"
+The words "gated" / "gate" are banned for pipeline or platform access. Endorsing the Principles for Responsible Carbon Markets is a shared commitment that *opens* access, not a barrier passed.
+— Use: *curated · open to selected/endorsed partners · earns its place*.
+— Vetting is **360° due diligence on all parties** (funders, developers, and the CSOs/NGOs/FPOs alike) — never one-sided "we screen developers."
+
+### Courses: free to audit, certificate on login
+For Climate Learn™, lessons are open to anyone (free to audit, no paywall to learn); only *certification* requires login and is the paid layer. Never describe courses as a blanket "free tier / premium tier" and never imply lessons are paywalled — only certificates are.
 
 ---
 
@@ -109,4 +128,4 @@ This distinction is the brand's moral position. It must come through in every pi
 — Sarpanch, Balrampur district, 2023
 
 **Lede:**
-"C-GEM sits between farming communities and the carbon market. We review contracts, negotiate terms, and ensure fair benefit-sharing — independently, with no commercial interest in the outcome."
+"C-GEM sits between farming communities and the carbon market. We review contracts, negotiate terms, and ensure fair benefit-sharing — independently, representing the community and only the community."

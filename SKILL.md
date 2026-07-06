@@ -66,7 +66,7 @@ Apply the platform skin: `<body class="platform-skin">` or `<section class="plat
 ## Colour tokens (full reference in `references/tokens.md`)
 
 **Surface**
-- `--paper #FFFFFF` — the only page ground. Never cream, grey, or tonal.
+- `--paper #FFFFFF` — the only page ground. Never cream or grey. (`--paper-tonal` / `--paper-card` below are for section breaks and cards, not the page ground.)
 - `--paper-tonal #F6F7F2` — section breaks only
 - `--paper-card #F4F4EF` — cards, chips
 
@@ -113,8 +113,6 @@ Headings: weight 500, line-height 1.05, tracking −0.025em to −0.035em. Body:
 
 ## Type roles — use these CSS classes
 
-All tokens and the classes below live in `colors_and_type.css` at the skill root. Every template links it (`<link rel="stylesheet" href="../colors_and_type.css">`); link it the same way in new HTML rather than re-declaring tokens.
-
 ```
 .voice       Newsreader italic, leaf-700. Community quotes, ledes, emphasis.
              Platform: mono caps instead.
@@ -128,7 +126,7 @@ All tokens and the classes below live in `colors_and_type.css` at the skill root
 .attribution Same as footnote.
 .mono        Code chip on --paper-card.
 .deva        Devanagari helper, weight 600.
-.brushmark-bg  Brushmark backdrop on a section — use `assets/logos/logo-brushmark.png` as `background-image`, never a CSS text "C" or SVG path approximation. Opacity by role: 6–10% as a hero/section watermark (`.brushmark-bg` helper defaults to 7%); up to 12–14% as a centred voice anchor on a paper-tonal cover section. From a file in `templates/` the relative path is `../assets/logos/logo-brushmark.png`; embed as base64 if the file will be opened standalone.
+.brushmark-bg  Brushmark backdrop on a section — use `assets/logo-brushmark.png` as `background-image`, never a CSS text "C" or SVG path approximation. Opacity by role: 6–10% as a hero/section watermark (`.brushmark-bg` helper defaults to 7%); up to 12–14% as a centred voice anchor on a paper-tonal cover section. The asset ships at `assets/logo-brushmark.png` (relative to the skill root); use that relative path, or embed as base64 if the file will be opened standalone.
 ```
 
 **Geist Mono discipline — critical:** Geist Mono is a precision instrument, not wallpaper. Overusing it (eyebrows on every section, all stat units, all footnotes, all chips, the triplet, the CTA label) makes the output read as generic AI-generated design. Use it for: `.eyebrow` section labels, `.stat` figures, `.triplet` signature lines, `.footnote`/`.attribution` meta. Do NOT use it for: body copy, sub-headings, button labels, card descriptions, or any text a reader actually reads for meaning. If in doubt, use Geist (the display/body font) instead. The contrast between Newsreader Italic (warm, human) and Geist Mono (precise, functional) is what makes the brand feel intelligent — not the mono font itself.
@@ -141,11 +139,11 @@ All tokens and the classes below live in `colors_and_type.css` at the skill root
 
 ## Logo rules
 
-Assets in `assets/logos/` — horizontal, stacked, logomark variants in black/white/inverse/full-colour.
+Assets in `assets/logos/` — six cuts (Stacked, Logomark, Horizontal, Horizontal Alternative, Textmark, Brushmark), most in Full Colour / Black / White / Inverse. Not every colourway is shipped (e.g. Logomark is Full Colour + alt crop only) — see `references/assets.md` for the exact file list and never invent a path.
 
 - **Clear space:** half the cap-height of "C-GEM" on all sides minimum
 - **Never** recolour the brushmark arc
-- **Never** substitute the brushmark with a CSS text character, SVG arc, or ::before pseudo-element — always use `assets/logos/logo-brushmark.png`
+- **Never** substitute the brushmark with a CSS text character, SVG arc, or ::before pseudo-element — always use `assets/logo-brushmark.png`
 - **Never** place Full Colour on coloured, patterned, or photographic backgrounds — use White or Inverse there
 - **Never** crop, stretch, skew, or rotate
 - **Minimum:** 80px wide (digital), 18mm (print)
@@ -165,14 +163,22 @@ Photography in `assets/photography/`, illustrations in `assets/illustrations/`.
 
 ---
 
-## Hard facts — use these, formatted exactly
+## Hard facts — use these, formatted exactly (never round, restate, or extrapolate)
 
-Since 2022:
-- **2,71,000 farming families**
-- **5 verified projects**
-- **14 Indian states**
+Headline:
+- **2,71,000 farming families** in reach (as of 2025)
+- **5 active projects** across **4 states**; organisational presence across **14+ states**
+- **281%** year-over-year farmer reach growth
+
+Land / climate / benefit (carry basis + status):
+- **~3 lakh Ha** land under transition · **~21 Mt CO2e** mitigation potential over 20 years (estimated) · **₹15 crore** additional farmer benefits over 20 years
+- 2025: **10 major trainings** · **250+ participants** · **8 MoUs** (GNFSU, RySS/APCNF, Net Zero Protocol, Zomato, CIMMYT, Sathi-UP, PANI-UP, IFHD)
+
+Organisation: Section 8 non-profit **Eco-Value Empowerment Foundation**, incorporated **05 April 2024**, Ahmedabad; **12A/80G** valid to AY 2029–30.
 
 Key partners: AKRSP (India), Varaha Climate Ag., Fair Climate Fund India, Gram Vikas, Cohesion Foundation Trust, Shroffs Foundation Trust, FES, LANDSTACK, LGT Venture Philanthropy, Jain Irrigation, Godavari Biorefineries, Rainmatter Foundation.
+
+Full confirmed figures, project roster, and public-copy framing live in the website build brief (`brand_book/_archive/CONTEXT.md`) — some facts there are marked **INTERNAL** and must not go into public copy. See `references/programmes.md` for the fuller fact set and `references/voice.md` for the public-copy guardrails.
 
 ---
 
@@ -188,9 +194,11 @@ Before finishing any artefact, verify every item:
 6. Voice moments in Newsreader Italic (or mono caps in platform skin)?
 7. Logo on clean ground with clear space, ≥80px?
 8. Sky `#3A5FA8` only on EEF statutory stamp — nowhere else?
-9. Brushmark is `assets/logos/logo-brushmark.png` (not a CSS text char or SVG arc) at a sanctioned opacity — 6–10% watermark, up to 12–14% only as a centred voice anchor?
+9. Brushmark is `assets/logo-brushmark.png` (not a CSS text char or SVG arc) at a sanctioned opacity — 6–10% watermark, up to 12–14% only as a centred voice anchor?
 10. Geist Mono used sparingly (labels, stats, meta only) — not on body copy or button text?
-11. Copy contains no "no stake in credits" or similar language about C-GEM's financial position in the market?
+11. Copy contains no "no stake in credits", "no cut", "no commercial/financial interest", or similar language about C-GEM's financial position in the market?
+12. Pipeline/platform access never described as "gated" — framed as *curated · open to endorsed partners*? Vetting framed as 360° due diligence on all parties, not one-sided screening?
+13. Climate Learn™ courses framed as free-to-audit with certification on login — not a blanket "free/premium tier", not lessons paywalled?
 
 ---
 
