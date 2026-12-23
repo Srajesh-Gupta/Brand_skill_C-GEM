@@ -146,3 +146,25 @@ Never set Devanagari in a Latin-only font — it falls back to tofu (blank squar
 ```
 
 Body baseline (already in `colors_and_type.css`): Geist, 16px, 1.5 line-height, `--ink` colour, `optimizeLegibility`, antialiased.
+
+---
+
+## Type roles — use these CSS classes
+
+```
+.voice       Newsreader italic, leaf-700. Community quotes, ledes, emphasis.
+             Platform: mono caps instead.
+.triplet     Signature rhythm. Mono caps, green dots. "Farmers First · Climate Always"
+.stat        Big tabular-num figure. Include <span class="unit"> child.
+             .unit must use `font-size: clamp(11px, 0.32em, 18px)` — never bare `0.32em`.
+.eyebrow     Mono 11px caps, 0.12em tracking, leaf-600. Section labels ONLY.
+.hl          Sprout/lime inline highlight on emphasis word.
+.lede        18px intro paragraph, max-width 60ch.
+.footnote    10.5px mono caps, ink-faint.
+.attribution Same as footnote.
+.mono        Code chip on --paper-card.
+.deva        Devanagari helper, weight 600.
+.brushmark-bg  Brushmark backdrop on a section — use `assets/logo-brushmark.png` as `background-image`, never a CSS text "C" or SVG path approximation. Opacity by role: 6–10% as a hero/section watermark (`.brushmark-bg` helper defaults to 7%); up to 12–14% as a centred voice anchor on a paper-tonal cover section. The asset ships at `assets/logo-brushmark.png` (relative to the skill root); use that relative path, or embed as base64 if the file will be opened standalone.
+```
+
+**Geist Mono discipline — critical:** Geist Mono is a precision instrument, not wallpaper. Overusing it (eyebrows on every section, all stat units, all footnotes, all chips, the triplet, the CTA label) makes the output read as generic AI-generated design. Use it for: `.eyebrow` section labels, `.stat` figures, `.triplet` signature lines, `.footnote`/`.attribution` meta. Do NOT use it for: body copy, sub-headings, button labels, card descriptions, or any text a reader actually reads for meaning. If in doubt, use Geist (the display/body font) instead. The contrast between Newsreader Italic (warm, human) and Geist Mono (precise, functional) is what makes the brand feel intelligent — not the mono font itself.

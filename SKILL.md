@@ -1,6 +1,7 @@
 ---
 name: cgem-brand
 description: "C-GEM brand skill — generates on-brand content, copy, HTML, and documents for C-GEM (Centre for Grower-centric Eco-value Mechanisms), India's only non-profit accountability partner for smallholder farming communities in carbon and ecosystem markets. Covers: marketing pages, programme communications (Carbon Ready™ / Carbon Bridge™ / Climate Learn™ / Beyond Carbon™), partnership memos, transparency dashboards, slide decks, social posts, annual reports, field updates, and the C-GEM HTML design system. Voice is grounded, rights-based, farmers as protagonists — never beneficiaries."
+model: sonnet
 ---
 
 # C-GEM Brand Skill
@@ -23,7 +24,7 @@ C-GEM is India's only non-profit accountability partner for smallholder farming 
 
 3. **Need assets?** → Logos, brushmark, illustrations, photography all referenced in `assets/` and `references/assets.md`.
 
-4. **Generating copy?** → Read `references/voice.md` before writing a single word.
+4. **Generating copy?** → The pre-delivery checklist below covers routine copy. Read `references/voice.md` for long-form public copy (web pages, reports, press) or when a wording or casing question comes up.
 
 ---
 
@@ -111,25 +112,9 @@ Headings: weight 500, line-height 1.05, tracking −0.025em to −0.035em. Body:
 
 ---
 
-## Type roles — use these CSS classes
+## Type roles
 
-```
-.voice       Newsreader italic, leaf-700. Community quotes, ledes, emphasis.
-             Platform: mono caps instead.
-.triplet     Signature rhythm. Mono caps, green dots. "Farmers First · Climate Always"
-.stat        Big tabular-num figure. Include <span class="unit"> child.
-             .unit must use `font-size: clamp(11px, 0.32em, 18px)` — never bare `0.32em`.
-.eyebrow     Mono 11px caps, 0.12em tracking, leaf-600. Section labels ONLY.
-.hl          Sprout/lime inline highlight on emphasis word.
-.lede        18px intro paragraph, max-width 60ch.
-.footnote    10.5px mono caps, ink-faint.
-.attribution Same as footnote.
-.mono        Code chip on --paper-card.
-.deva        Devanagari helper, weight 600.
-.brushmark-bg  Brushmark backdrop on a section — use `assets/logo-brushmark.png` as `background-image`, never a CSS text "C" or SVG path approximation. Opacity by role: 6–10% as a hero/section watermark (`.brushmark-bg` helper defaults to 7%); up to 12–14% as a centred voice anchor on a paper-tonal cover section. The asset ships at `assets/logo-brushmark.png` (relative to the skill root); use that relative path, or embed as base64 if the file will be opened standalone.
-```
-
-**Geist Mono discipline — critical:** Geist Mono is a precision instrument, not wallpaper. Overusing it (eyebrows on every section, all stat units, all footnotes, all chips, the triplet, the CTA label) makes the output read as generic AI-generated design. Use it for: `.eyebrow` section labels, `.stat` figures, `.triplet` signature lines, `.footnote`/`.attribution` meta. Do NOT use it for: body copy, sub-headings, button labels, card descriptions, or any text a reader actually reads for meaning. If in doubt, use Geist (the display/body font) instead. The contrast between Newsreader Italic (warm, human) and Geist Mono (precise, functional) is what makes the brand feel intelligent — not the mono font itself.
+Writing HTML? The CSS classes (`.voice`, `.triplet`, `.stat`, `.eyebrow`, `.hl`, `.lede`, `.footnote`, `.mono`, `.deva`, `.brushmark-bg`) and the Geist Mono discipline are in `references/typography.md`. Read them before styling.
 
 **Buttons:** `.btn--primary` (ink bg → leaf-800 hover) · `.btn--secondary` (outlined) · `.btn--leaf` · `.btn--ghost`
 
@@ -174,9 +159,7 @@ Land / climate / benefit (carry basis + status):
 - **~3 lakh Ha** land under transition · **~21 Mt CO2e** mitigation potential over 20 years (estimated) · **₹15 crore** additional farmer benefits over 20 years
 - 2025: **10 major trainings** · **250+ participants** · **8 MoUs** (GNFSU, RySS/APCNF, Net Zero Protocol, Zomato, CIMMYT, Sathi-UP, PANI-UP, IFHD)
 
-Organisation: Section 8 non-profit **Eco-Value Empowerment Foundation**, incorporated **05 April 2024**, Ahmedabad; **12A/80G** valid to AY 2029–30.
-
-Key partners: AKRSP (India), Varaha Climate Ag., Fair Climate Fund India, Gram Vikas, Cohesion Foundation Trust, Shroffs Foundation Trust, FES, LANDSTACK, LGT Venture Philanthropy, Jain Irrigation, Godavari Biorefineries, Rainmatter Foundation.
+Organisation details (legal entity, incorporation, 12A/80G) and the key partner list: `references/programmes.md`.
 
 Full confirmed figures, project roster, and public-copy framing live in the website build brief (`brand_book/_archive/CONTEXT.md`) — some facts there are marked **INTERNAL** and must not go into public copy. See `references/programmes.md` for the fuller fact set and `references/voice.md` for the public-copy guardrails.
 
